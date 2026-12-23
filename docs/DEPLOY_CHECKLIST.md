@@ -172,5 +172,5 @@ Reference checklist for deploying Fluxo to production. Complete each section bef
 
 - Neon Documentation: https://neon.tech/docs
 - Vercel Monorepo Guide: https://vercel.com/docs/monorepos
-- Railway Deploy Guide: https://docs.railway.app/guides/nodejs
+- Railway Deploy Guide: https://docs.railway.com/guides/express
 - Anthropic Best Practices: https://docs.anthropic.com/claude/docs/best-practices

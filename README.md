@@ -270,7 +270,7 @@ fluxo/
 
 ## 📜 License
 
-MIT © [milanNbg](https://github.com/milanNbg)
+MIT © [Milan Stanojević](https://github.com/milan-stanojevic-rs)
 
 ---
 
